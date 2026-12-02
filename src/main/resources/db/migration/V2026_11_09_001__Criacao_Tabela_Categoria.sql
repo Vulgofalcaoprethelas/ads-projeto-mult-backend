@@ -5,4 +5,3 @@ CREATE TABLE categorias
     tipo VARCHAR(20) NOT NULL,
     ativa BOOLEAN NOT NULL
 );
-
